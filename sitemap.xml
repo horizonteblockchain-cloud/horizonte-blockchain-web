@@ -198,6 +198,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://horizonteblockchain.org/noticia-sec-brokers-custodia-cripto.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://horizonteblockchain.org/noticia-ethereum-bn254-insegura.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
