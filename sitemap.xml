@@ -221,6 +221,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://horizonteblockchain.org/noticia-coinbase-bitcoin-resistente-cuantica.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://horizonteblockchain.org/noticia-ledger-falla-taproot-bitcoin.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
